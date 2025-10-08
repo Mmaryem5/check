@@ -1,0 +1,1 @@
+The application should allow users to create, update, and delete tasks, set task deadlines, and track their progress. Users should be able to sign up, log in, and have their own personalized task lists. The application should provide an intuitive user interface and a seamless user experience.# check
